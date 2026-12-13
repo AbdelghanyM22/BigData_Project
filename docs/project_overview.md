@@ -29,6 +29,18 @@ Road traffic accidents are a major safety concern across the United States, caus
 ### Why a 13% Sample?
 The full 3 GB CSV (7.7M rows) is too heavy for single-node personal laptops running WSL2 + Hadoop + Spark locally. A reproducible 13% random sample (`random_state=42`) gives ~1 million records (~378 MiB), which comfortably exceeds the 500,000-record / 200 MB requirement while remaining runnable on team laptops. Rare classes (Severity 1 and 4) may have slightly higher variance compared to the full dataset.
 
+### Dataset Profile (46 Columns)
+| Group | Columns | Type |
+| :--- | :--- | :--- |
+| **Identification** | `ID`, `Source` | String |
+| **Severity (Target)** | `Severity` (1 = least impact, 4 = greatest impact) | Integer |
+| **Time** | `Start_Time`, `End_Time`, `Weather_Timestamp` | Timestamp |
+| **Location** | `Start_Lat`, `Start_Lng`, `End_Lat`, `End_Lng`, `Street`, `City`, `County`, `State`, `Zipcode`, `Country`, `Timezone`, `Airport_Code` | Double / String |
+| **Distance & Text** | `Distance(mi)`, `Description` | Double / Text |
+| **Weather** | `Temperature(F)`, `Wind_Chill(F)`, `Humidity(%)`, `Pressure(in)`, `Visibility(mi)`, `Wind_Direction`, `Wind_Speed(mph)`, `Precipitation(in)`, `Weather_Condition` | Double / String |
+| **Road Features** | `Amenity`, `Bump`, `Crossing`, `Give_Way`, `Junction`, `No_Exit`, `Railway`, `Roundabout`, `Station`, `Stop`, `Traffic_Calming`, `Traffic_Signal`, `Turning_Loop` | Boolean |
+| **Daylight** | `Sunrise_Sunset`, `Civil_Twilight`, `Nautical_Twilight`, `Astronomical_Twilight` | String (Day/Night) |
+
 ## 4. Five Vs of Big Data
 - **Volume**: ~7.7M rows × 46 columns (~3 GB raw CSV; ~1M rows in our HDFS sample), exposing single-machine Pandas memory and speed limits.
 - **Velocity**: Records are aggregated from near-real-time traffic APIs (MapQuest, Bing) and periodically refreshed.

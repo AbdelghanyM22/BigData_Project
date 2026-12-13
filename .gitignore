@@ -1,0 +1,21 @@
+# Datasets & large generated outputs (excluded from git)
+accidents_clean/
+*.parquet
+*.csv
+outputs/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Spark / Hadoop local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+
+# OS files
+.DS_Store
+Thumbs.db

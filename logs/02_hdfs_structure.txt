@@ -1,0 +1,22 @@
+drwxr-xr-x   - medo supergroup          0 2026-12-15 00:09 /user/medo/us_accidents/cleaned
+drwxr-xr-x   - medo supergroup          0 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean
+-rw-r--r--   3 medo supergroup          0 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/_SUCCESS
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00000-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00001-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00002-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00003-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00004-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00005-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00006-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00007-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00008-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00009-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00010-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00011-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00012-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00013-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00014-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+-rw-r--r--   3 medo supergroup      4.2 M 2026-12-15 00:09 /user/medo/us_accidents/cleaned/accidents_clean/part-00015-a8712654-6fe5-4eae-b2de-9eb73054fc91-c000.snappy.parquet
+drwxr-xr-x   - medo supergroup          0 2026-12-12 03:33 /user/medo/us_accidents/raw
+-rw-r--r--   1 medo supergroup    377.8 M 2026-12-12 03:33 /user/medo/us_accidents/raw/us_accidents_sample.csv
+drwxr-xr-x   - medo supergroup          0 2026-12-12 03:19 /user/medo/us_accidents/results

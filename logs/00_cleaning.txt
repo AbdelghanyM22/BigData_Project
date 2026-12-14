@@ -1,0 +1,113 @@
+26/12/15 00:08:46 WARN Utils: Your hostname, medo resolves to a loopback address: 127.0.1.1; using 172.25.97.133 instead (on interface eth0)
+26/12/15 00:08:46 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/15 00:08:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 1:>                                                        (0 + 12) / 12][Stage 1:====>                                                    (1 + 11) / 12][Stage 1:========================>                                 (5 + 7) / 12]                                                                                26/12/15 00:08:54 WARN SparkStringUtils: Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[Stage 2:>                                                        (0 + 12) / 12][Stage 2:====>                                                    (1 + 11) / 12][Stage 2:=============================>                            (6 + 6) / 12]                                                                                [Stage 9:>                                                        (0 + 12) / 12]                                                                                /home/medo/BigData_Project/phase2_cleaning/02_data_cleaning.py:46: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.tight_layout(); plt.show()
+[Stage 12:=========>                                              (2 + 10) / 12]                                                                                [Stage 22:>                                                       (0 + 12) / 12][Stage 22:===================================================>    (11 + 1) / 12][Stage 24:>                                                       (0 + 12) / 16][Stage 24:==========================================>             (12 + 4) / 16][Stage 27:>                                                       (0 + 12) / 16][Stage 27:===================================>                    (10 + 6) / 16][Stage 27:==========================================>             (12 + 4) / 16]                                                                                [Stage 34:>                                                       (0 + 12) / 16][Stage 34:================================>                        (9 + 7) / 16][Stage 34:==========================================>             (12 + 4) / 16][Stage 37:======================================>                 (11 + 5) / 16][Stage 37:=================================================>      (14 + 2) / 16]                                                                                [Stage 44:>                                                       (0 + 12) / 16][Stage 44:==========================================>             (12 + 4) / 16][Stage 47:>                                                       (0 + 12) / 16][Stage 47:==========================================>             (12 + 4) / 16][Stage 47:=================================================>      (14 + 2) / 16]                                                                                [Stage 49:==========================================>              (9 + 3) / 12][Stage 51:>                                                       (0 + 12) / 16][Stage 51:======================================>                 (11 + 5) / 16][Stage 51:==========================================>             (12 + 4) / 16][Stage 54:>                                                       (0 + 12) / 16][Stage 54:==========>                                             (3 + 13) / 16][Stage 54:==========================================>             (12 + 4) / 16][Stage 58:>                                                         (0 + 1) / 1]                                                                                [Stage 59:>               (0 + 12) / 12][Stage 60:>                (0 + 0) / 12][Stage 59:=>              (1 + 11) / 12][Stage 60:>                (0 + 1) / 12][Stage 59:====>            (3 + 9) / 12][Stage 60:>                (0 + 3) / 12][Stage 59:=====>           (4 + 8) / 12][Stage 60:====>            (3 + 4) / 12][Stage 59:=====>           (4 + 8) / 12][Stage 60:========>        (6 + 4) / 12][Stage 60:===================================================>    (11 + 1) / 12][Stage 62:>                                                       (0 + 12) / 16][Stage 62:>               (0 + 12) / 16][Stage 64:>                (0 + 0) / 16][Stage 62:===>            (3 + 12) / 16][Stage 64:>                (0 + 0) / 16][Stage 62:=======>         (7 + 9) / 16][Stage 64:>                (0 + 3) / 16][Stage 62:==========>     (10 + 6) / 16][Stage 64:>                (0 + 6) / 16][Stage 62:============>   (12 + 4) / 16][Stage 64:>                (0 + 8) / 16][Stage 62:============>   (12 + 4) / 16][Stage 64:=====>           (5 + 8) / 16][Stage 62:============>   (12 + 4) / 16][Stage 64:=======>         (7 + 8) / 16][Stage 62:============>   (12 + 4) / 16][Stage 64:========>        (8 + 8) / 16][Stage 64:============================>                            (8 + 8) / 16][Stage 64:==========================================>             (12 + 4) / 16][Stage 67:>                                                       (0 + 12) / 16][Stage 67:==========================================>             (12 + 4) / 16][Stage 67:=================================================>      (14 + 2) / 16][Stage 71:>                                                         (0 + 8) / 8][Stage 71:==============>                                           (2 + 6) / 8]                                                                                [Stage 74:>                                                       (0 + 12) / 16][Stage 74:===>                                                    (1 + 12) / 16][Stage 74:=================>                                      (5 + 11) / 16][Stage 74:======================================>                 (11 + 5) / 16][Stage 74:==========================================>             (12 + 4) / 16][Stage 74:====================================================>   (15 + 1) / 16]                                                                                [Stage 98:>                                                       (0 + 12) / 16][Stage 98:===>                                                    (1 + 12) / 16][Stage 98:==========================================>             (12 + 4) / 16][Stage 102:>                                                        (0 + 1) / 1]                                                                                [Stage 112:>                                                      (0 + 12) / 16][Stage 112:=========================================>             (12 + 4) / 16][Stage 112:===================================================>   (15 + 1) / 16]                                                                                Rows: 1004691 Columns: 46
+root
+ |-- ID: string (nullable = true)
+ |-- Source: string (nullable = true)
+ |-- Severity: integer (nullable = true)
+ |-- Start_Time: timestamp (nullable = true)
+ |-- End_Time: timestamp (nullable = true)
+ |-- Start_Lat: double (nullable = true)
+ |-- Start_Lng: double (nullable = true)
+ |-- End_Lat: double (nullable = true)
+ |-- End_Lng: double (nullable = true)
+ |-- Distance_mi: double (nullable = true)
+ |-- Description: string (nullable = true)
+ |-- Street: string (nullable = true)
+ |-- City: string (nullable = true)
+ |-- County: string (nullable = true)
+ |-- State: string (nullable = true)
+ |-- Zipcode: string (nullable = true)
+ |-- Country: string (nullable = true)
+ |-- Timezone: string (nullable = true)
+ |-- Airport_Code: string (nullable = true)
+ |-- Weather_Timestamp: timestamp (nullable = true)
+ |-- Temperature_F: double (nullable = true)
+ |-- Wind_Chill_F: double (nullable = true)
+ |-- Humidity_pct: double (nullable = true)
+ |-- Pressure_in: double (nullable = true)
+ |-- Visibility_mi: double (nullable = true)
+ |-- Wind_Direction: string (nullable = true)
+ |-- Wind_Speed_mph: double (nullable = true)
+ |-- Precipitation_in: double (nullable = true)
+ |-- Weather_Condition: string (nullable = true)
+ |-- Amenity: boolean (nullable = true)
+ |-- Bump: boolean (nullable = true)
+ |-- Crossing: boolean (nullable = true)
+ |-- Give_Way: boolean (nullable = true)
+ |-- Junction: boolean (nullable = true)
+ |-- No_Exit: boolean (nullable = true)
+ |-- Railway: boolean (nullable = true)
+ |-- Roundabout: boolean (nullable = true)
+ |-- Station: boolean (nullable = true)
+ |-- Stop: boolean (nullable = true)
+ |-- Traffic_Calming: boolean (nullable = true)
+ |-- Traffic_Signal: boolean (nullable = true)
+ |-- Turning_Loop: boolean (nullable = true)
+ |-- Sunrise_Sunset: string (nullable = true)
+ |-- Civil_Twilight: string (nullable = true)
+ |-- Nautical_Twilight: string (nullable = true)
+ |-- Astronomical_Twilight: string (nullable = true)
+
+End_Lng                  44.07
+End_Lat                  44.07
+Precipitation_in         28.56
+Wind_Chill_F             25.89
+Wind_Speed_mph            7.44
+Visibility_mi             2.29
+Wind_Direction            2.28
+Weather_Condition         2.25
+Humidity_pct              2.25
+Temperature_F             2.12
+Pressure_in               1.82
+Weather_Timestamp         1.56
+Sunrise_Sunset            0.31
+Civil_Twilight            0.31
+Astronomical_Twilight     0.31
+Nautical_Twilight         0.31
+Airport_Code              0.29
+Street                    0.14
+Timezone                  0.10
+Zipcode                   0.02
+dtype: float64
+('After removing duplicates', 1000845)
+Distance cap (miles): 6.6610000000000005
+                          Step    Rows
+                      Raw data 1004691
+     After removing duplicates 1000845
+After removing invalid records 1000845
+       After duration outliers  996288
+              Final clean data  996288
+
+Columns still containing nulls:
+ Series([], dtype: float64)
+Columns: 46
++-------+------------------+------------------+-----------------+-----------------+------------------+------------------+------------------+
+|summary|      Duration_min|       Distance_mi|    Temperature_F|     Humidity_pct|       Pressure_in|     Visibility_mi|    Wind_Speed_mph|
++-------+------------------+------------------+-----------------+-----------------+------------------+------------------+------------------+
+|  count|            996288|            996288|           996288|           996288|            996288|            996288|            996288|
+|   mean|107.69632251584495|0.4998294238235243|61.66081343948744|64.87266934862208|29.542376230567747| 9.100411025727505| 7.614950596614665|
+| stddev|123.22354924730631| 1.110621462675435|18.94805126361884|22.60459822149491|0.9972691172110576|2.5460574671663863|5.0990066810567045|
+|    min|               3.0|               0.0|            -37.0|              1.0|              20.0|               0.0|               0.0|
+|    25%|31.083333333333332|               0.0|             49.0|             49.0|             29.38|              10.0|               5.0|
+|    50%|              74.7|             0.027|             64.0|             67.0|             29.86|              10.0|               7.0|
+|    75%|124.28333333333333|             0.458|             76.0|             84.0|             30.03|              10.0|              10.0|
+|    max|            1440.0|6.6610000000000005|            127.4|            100.0|             31.12|              50.0|             142.7|
++-------+------------------+------------------+-----------------+-----------------+------------------+------------------+------------------+
+
++--------+------+
+|Severity| count|
++--------+------+
+|       1|  8793|
+|       2|792725|
+|       3|169094|
+|       4| 25676|
++--------+------+
+
+Saved rows: 996288

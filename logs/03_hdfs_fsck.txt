@@ -1,0 +1,46 @@
+FSCK started by medo (auth:SIMPLE) from /127.0.0.1 for path /user/medo/us_accidents/raw/us_accidents_sample.csv at Tue Dec 15 00:12:52 EET 2026
+
+/user/medo/us_accidents/raw/us_accidents_sample.csv 396165279 bytes, replicated: replication=1, 3 block(s):  OK
+0. BP-374817111-127.0.1.1-1797038277687:blk_1073741825_1001 len=134217728 Live_repl=1
+1. BP-374817111-127.0.1.1-1797038277687:blk_1073741826_1002 len=134217728 Live_repl=1
+2. BP-374817111-127.0.1.1-1797038277687:blk_1073741827_1003 len=127729823 Live_repl=1
+
+
+Status: HEALTHY
+ Number of data-nodes:	1
+ Number of racks:		1
+ Total dirs:			0
+ Total symlinks:		0
+
+Replicated Blocks:
+ Total size:	396165279 B
+ Total files:	1
+ Total blocks (validated):	3 (avg. block size 132055093 B)
+ Minimally replicated blocks:	3 (100.0 %)
+ Over-replicated blocks:	0 (0.0 %)
+ Under-replicated blocks:	0 (0.0 %)
+ Mis-replicated blocks:		0 (0.0 %)
+ Default replication factor:	1
+ Average block replication:	1.0
+ Missing blocks:		0
+ Corrupt blocks:		0
+ Missing replicas:		0 (0.0 %)
+ Blocks queued for replication:	0
+
+Erasure Coded Block Groups:
+ Total size:	0 B
+ Total files:	0
+ Total block groups (validated):	0
+ Minimally erasure-coded block groups:	0
+ Over-erasure-coded block groups:	0
+ Under-erasure-coded block groups:	0
+ Unsatisfactory placement block groups:	0
+ Average block group size:	0.0
+ Missing block groups:		0
+ Corrupt block groups:		0
+ Missing internal blocks:	0
+ Blocks queued for replication:	0
+FSCK ended at Tue Dec 15 00:12:52 EET 2026 in 5 milliseconds
+
+
+The filesystem under path '/user/medo/us_accidents/raw/us_accidents_sample.csv' is HEALTHY

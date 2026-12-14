@@ -10,6 +10,12 @@ End-to-end Big Data Analytics project built with **Hadoop HDFS**, **Hadoop Strea
 
 Sample CSV download and full WSL2 + Hadoop 3.3.6 HDFS setup instructions are in [`docs/hdfs_setup_guide.md`](docs/hdfs_setup_guide.md).
 
+## Report
+- [`report/US_Traffic_Accident_Project.pdf`](report/US_Traffic_Accident_Project.pdf) (Word version: `report/US_Traffic_Accident_Project.docx`)
+
+## Verification
+Run `bash run_checks.sh` from the repo root inside WSL (HDFS running). It saves the HDFS structure, fsck output, the Phase 3 benchmark on real Hadoop, and the Hadoop Streaming job log in `logs/`.
+
 ## Repository Structure
 ```text
 ├── docs/

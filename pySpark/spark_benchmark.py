@@ -1,34 +1,5 @@
 #!/usr/bin/env python3
-"""
-US Accidents - PySpark benchmark: RDD vs DataFrame vs Spark SQL (vs Pandas / Hadoop)
-====================================================================================
 
-الجزء الخاص بك:
-  1) تنفيذ نفس المهمة بـ PySpark RDDs
-  2) تنفيذها بـ PySpark DataFrames و Spark SQL
-  3) قياس Execution Time لكل طريقة
-  4) مقارنة النتائج مع Hadoop و Pandas
-  5) تجهيز Comparison Tables و Charts
-
-الاستعلامات (نفس المنطق في كل الطرق):
-  Q1  عدد الحوادث لكل ولاية                         (group by + count)
-  Q2  متوسط Severity و Duration لكل Weather_Group   (group by + avg, مع تجاهل null)
-  Q3  عدد الحوادث لكل (Season, Severity)            (group by بمفتاحين)
-  Q4  أعلى 10 مدن في الحوادث الخطيرة Severity>=3    (filter + group + sort + top-N)
-
-الاستخدام:
-  python spark_benchmark.py --data /path/to/parquet_folder
-  python spark_benchmark.py --data "part1/*.parquet" "part2/*.parquet" --runs 5
-  python spark_benchmark.py --data data/ --hadoop-times hadoop_times.json
-
-  حيث hadoop_times.json شكله:  {"Q1": 41.2, "Q2": 44.0, "Q3": 40.5, "Q4": 52.3}
-  (الأزمنة بالثواني من زمايلك. لو الملف مش موجود الأعمدة هتتكتب N/A ومش هتظهر في الرسم)
-
-المخرجات (في فولدر --out، الافتراضي benchmark_output):
-  timings_raw.csv, comparison_query_times.csv, comparison_summary.csv,
-  results_Q1..Q4.csv, comparison_tables.md,
-  chart_query_times.png, chart_total_time.png, chart_speedup_vs_pandas.png
-"""
 import argparse
 import glob
 import json
